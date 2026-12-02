@@ -1,8 +1,8 @@
 # Amberline Grand Prix
 
-![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)
-![rank](https://make.fun/badge/best-racing-game-20261202-2000/isnames2/best-racing-game-20261202-2000/rank.svg)
-![reward](https://make.fun/badge/best-racing-game-20261202-2000/isnames2/best-racing-game-20261202-2000/reward.svg)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/isnames2/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/isnames2/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 An original 2D canvas racing game for the make.fun **best-racing-game-20261202-2000** bounty: three laps of the Amberline Circuit against three rivals, with a start-lights countdown, boost pads, drifting, and a finish that actually finishes.
 
